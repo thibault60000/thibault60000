@@ -1,43 +1,3 @@
-<h3 align="left">Développeur</h3>
-
-</br>
-
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-   <img src="https://github-profile-trophy.vercel.app/?username=thibault60000" alt="thibault60000" />
-  </a>
-</p>
-
-- 🔭 Je travaille actuellement sur **NuxtJS + GraphQL + Docker + Elastic Search**
-
-- 🌱 En cours d'apprentissage sur **Vue 3 / Flutter React Fiber**
- 
-- 📝 J'écrivais régulièrement des articles sur [https://medium.com/@thibault60000](https://medium.com/@thibault60000) mais j'ai un peu moins de temps 😬
-
-- 💬 Mes derniers projets en cours : 
-
--> Mon bureau avec ThreeJS https://github.com/thibault60000/my-desk-threejs
- 
--> Une application de listing de cadeaux (Backend : Keystone, GraphQL, NodeMailer. Front : NextJS, Tailwind, PrimeReact) https://github.com/thibault60000/keystone-6-backend et https://github.com/thibault60000/keystone-6-frontend
-
--> J'apprends petit à petit Flutter avec des projets comme 1. Quizz https://github.com/thibault60000/flutter-quizz , 2. Musique https://github.com/thibault60000/flutter-music
-
--> Toujours un peu de ThreeJS avec un petit portail https://github.com/thibault60000/three-portal-scene
-
--> Un peu moins fan mais apprentissage de Gatsby avec un site web / CRM de menu de restaurant https://github.com/thibault60000/gatsby-eat
-
-
-- En ce moment je travaille beaucoup sur Clickup, Slack, Figma mais j'ai vu JIRA, Trello, Monday, Notion, Teams, Whimsical, ...etc
-
-<h3 align="left">Contactez moi:</h3>
-<p align="left">
-     <a href="https://linkedin.com/in/thibault-jeanpierre-a9b40295" target="blank">
-           <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="thibault-jeanpierre-a9b40295" height="30" width="40" />
-       </a>
-</p>
-
-<h3 align="left">Technos et outils :</h3>
-
 <p align="left"> 
     <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> 
         <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> 
@@ -69,8 +29,6 @@
     <img src="https://www.vectorlogo.zone/logos/mochajs/mochajs-icon.svg" alt="mocha" width="40" height="40"/> 
   </a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a><a href="https://nestjs.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> 
   </a><a href="https://nodejs.org" target="_blank" rel="noreferrer"> 
    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>       </a><a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> 
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> 
@@ -89,13 +47,5 @@
     <img src="https://bestofjs.org/logos/vuetify.svg" alt="vuetify" width="40" height="40"/> 
   </a><a href="https://webpack.js.org" target="_blank" rel="noreferrer"> 
     <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> 
-  </a><a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> 
   </a> 
-</p><p>
-  &nbsp;
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=thibault60000&show_icons=true&locale=fr" alt="thibault60000" />
-</p><p>
-  &nbsp;
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=thibault60000&orgs=Homepilot&locale=fr" alt="thibault60000" />
 </p>
