@@ -1,8 +1,8 @@
 # Hi, I'm Thibault
 
 I'm a software developer from Compiègne, France, with more than 9 years of experience. In my spare time I build tools
-around the games and hardware I use: cockpit displays, sim racing dashboards, 3D printed parts and the software to
-design them.
+around the games and hardware I use: cockpit displays, sim racing dashboards, 3D printed parts, the software to
+design them, and a few games of my own.
 
 ## Citadel MFD
 
@@ -49,11 +49,48 @@ case display or on your phone. It reads the telemetry the game itself provides.
       <p><a href="https://github.com/thibault60000/agents-house">Code</a> · <a href="https://github.com/thibault60000/agents-house/releases/latest">Download for Linux</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/thibault60000/r3f-hexagon-procedural"><img src="assets/hexagons.jpg" width="100%" alt="Procedural terrain made of hexagonal tiles: rivers, beaches, forests and mountains"></a>
+      <h3>Procedural hexagons</h3>
+      <p>A terrain generator made of hexagonal tiles, with presets from plains to volcanoes and live control over the noise.</p>
+      <p><code>React Three Fiber</code> <code>Three.js</code></p>
+      <p><a href="https://github.com/thibault60000/r3f-hexagon-procedural">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/thibault60000/leonida"><img src="assets/leonida.jpg" width="100%" alt="Leonida: search page with categories and filters"></a>
+      <h3>Leonida</h3>
+      <p>A fan-made GTA VI directory: heists, vehicles, weapons and collectibles, sorted by what each chapter unlocks. In French.</p>
+      <p><code>JavaScript</code> <code>Leaflet</code></p>
+      <p><a href="https://github.com/thibault60000/leonida">Code</a></p>
+    </td>
+  </tr>
 </table>
 
 Strata and Trofeo SimHub meet on my desk: the first designed the
 [printed mount](https://github.com/thibault60000/strata/blob/main/models/support_trofeo_r9.py) for the screen that the
 second one drives.
+
+## Games in progress
+
+Both are still in development and their code is private.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/ashbourne.jpg" width="100%" alt="Ashbourne: a survivor surrounded by zombies at a crossroads">
+      <h3>Ashbourne</h3>
+      <p>An open-world zombie survival game seen from above. Scavenge, build and power a shelter, drive, and hold out through the night, alone or with friends.</p>
+      <p><code>TypeScript</code> <code>Three.js</code> <code>Colyseus</code> · in development</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/oops-all-patients.jpg" width="100%" alt="Oops! All Patients: aerial view of the asylum and its grounds">
+      <h3>Oops! All Patients</h3>
+      <p>A first-person co-op escape game set in an asylum that refuses to let its residents leave, for 1 to 6 players. Learn the daily routine, solve the puzzles and find the way out.</p>
+      <p><code>Unreal Engine 5</code> <code>Python</code> · work in progress</p>
+    </td>
+  </tr>
+</table>
 
 ### Also here
 
@@ -61,13 +98,13 @@ second one drives.
   tracker for Star Citizen, now offline and open to anyone who wants to take it over. `SvelteKit` `Supabase`
 - [Survival Arena](https://github.com/thibault60000/survival-arena): a small wave survival game in the browser.
   [Play it](https://survival-arena.vercel.app). `React Three Fiber` `Rapier`
-- [Procedural hexagons](https://github.com/thibault60000/r3f-hexagon-procedural) and other React Three Fiber
-  experiments.
+- [React Three Fiber experiments](https://github.com/thibault60000?tab=repositories&q=r3f): physics, portals, 3D text and
+  post-processing.
 
 ## What I work with
 
 **Languages:** TypeScript, JavaScript, Python, C#, Rust, SQL\
 **Web:** React, Next.js, Vue, Svelte, Node.js, GraphQL, Tailwind CSS\
-**3D:** Three.js, React Three Fiber, Direct3D, Blender, build123d\
+**3D:** Three.js, React Three Fiber, Direct3D, Unreal Engine 5, Blender, build123d\
 **Desktop:** Tauri, Electron\
 **Data and tooling:** PostgreSQL, MySQL, Elasticsearch, Docker, Git, Figma
